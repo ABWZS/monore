@@ -1,0 +1,23 @@
+{
+  "name": "@monore/root",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A monorepo project using pnpm, changeset and rollup",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "publish": "pnpm publish -r --access public"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@changesets/cli": "^2.27.1",
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "rollup": "^4.18.0",
+    "typescript": "^5.4.5"
+  }
+}
